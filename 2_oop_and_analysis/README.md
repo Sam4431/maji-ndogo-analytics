@@ -22,6 +22,10 @@ Grouping and filtering the joined data shows tea has the most above-average fiel
 
 ![Analysis identifying tea as the top-performing crop](images/03-top-crop-tea.png)
 
+The work was published as a series of small, descriptive commits, one step at a time.
+
+![Git log showing a sequence of scoped commits](images/04-git-log.png)
+
 ## So What?
 
 The Ministry gets a recommendation of tea for the cool, clean, high-elevation highland plots, backed by steps it can check. The survey system also keeps working as the data grows and protects itself from bad entries.
